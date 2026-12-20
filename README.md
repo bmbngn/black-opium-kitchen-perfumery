@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/bmbngn/black-opium-kitchen-perfumery/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 [![reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/bmbngn/black-opium-kitchen-perfumery/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 
-A measured beginner perfume recipe inspired by Black Opium's public notes: a 20.0g batch at 15% fragrance strength (3.0g scent materials in 0.1g kitchen-scale steps, 17.0g perfumer's alcohol), with coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and cedar, a four-week maceration schedule, and patch-test safety notes. Running the program writes the recipe to `/output/entry.txt` (or `./output/entry.txt` locally) after checking that its grams add up.
+100.00g, 18% coffee-vanilla EDP: 8 weighed notes, 6-week maceration, 48-hour patch test — a stdlib-only Python program that writes one beginner Black Opium-inspired perfume recipe to `/output/entry.txt`, re-deriving the formula arithmetic and validating the 1000-character gate before writing.
 
 ## Run it
 
